@@ -1,0 +1,112 @@
+body
+{
+    font-family:'Times New Roman', Times, serif;
+}
+.button
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-bottom: 10px;
+    gap: 5px;
+    margin-bottom: 20px;
+    background-color: lightslategray;
+    color: white;
+    width: 1.7in;
+    height: 0.5in;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: medium;
+    font-weight: bolder;
+}
+.button2
+{
+    width: 2in;
+}
+.flex
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+}
+.color
+{
+    width: 0.5in;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.selector-flex
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+ul
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+ul li
+{
+    list-style: none;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 8px 16px;
+    width: 30%;
+    font-size: 20px;
+    font-weight: bold;
+}
+#input-el
+{
+    display: block;
+    margin: auto;
+    border: 2px solid black;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: large;
+    font-weight: bold;
+    width: 30%;
+    overflow-wrap: break-word; 
+    white-space: normal;
+}
+.list
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items:center ;
+    gap: 5px;
+    width: 100%;
+    overflow-wrap: break-word; 
+    white-space: normal;
+}
+.rem-edit
+{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.btnicon
+{
+    background-color: lightslategray;
+    color: white;
+    width: 1;
+    border-radius: 50%;
+    border: 2px solid black;
+    padding: 5px 10px;
+}
+button
+{
+    cursor: pointer;
+}
